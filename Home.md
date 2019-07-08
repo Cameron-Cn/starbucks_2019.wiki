@@ -5,6 +5,7 @@
 When possible, processes and projects should be recorded on GitHub--potentially with an updated Wiki or Issue entry, but at least with an upload comment.
 (We may want to appoint or otherwise discuss a "records" position.)
 
+
 #### Locations
 Everything is on GitHub--should be on GitHub. Remember to update to GitHub when you make changes!
 
