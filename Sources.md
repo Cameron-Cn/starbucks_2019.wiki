@@ -15,4 +15,4 @@ Starbucks Documents
 + 27 Years of Stock Price | https://www.macrotrends.net/stocks/charts/SBUX/starbucks/stock-price-history
 
 HTML
-+W3 Schools Base for HTML | https://www.w3schools.com/html/default.asp
++ W3 Schools Base for HTML | https://www.w3schools.com/html/default.asp
