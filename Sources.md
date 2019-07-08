@@ -1,4 +1,4 @@
-# Welcome to the Sources Page! { &#9982 }
+# Welcome to the Sources Page! { &#9982; }
 
 ### Sources for Starbucks Data
 Format:
