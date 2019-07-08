@@ -13,7 +13,6 @@ Everything is on GitHub--should be on GitHub. Remember to update to GitHub when 
 ### Discussion
 We don't really have any "bugs" in our project, but the `Issues` section of GitHub should be really useful for having discussion around what things need to be worked on. 
 
-
 ---
 ---
-<center> To Caffeine! </center>
+### To Caffeine!
