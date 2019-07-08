@@ -18,4 +18,5 @@ HTML
 + W3 Schools Base for HTML | https://www.w3schools.com/html/default.asp
 
 Starbucks LOGO
-+ http://clemmoaroundtheworld.com/wp-content/uploads/2013/10/Starbucks-Logo-clemmo.gif
++ CURRENT | http://clemmoaroundtheworld.com/wp-content/uploads/2013/10/Starbucks-Logo-clemmo.gif
++ ORIGINAL | https://thesocietypages.org/socimages/files/2008/06/media-starbucks-logo1.jpg
