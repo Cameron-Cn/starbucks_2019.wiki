@@ -20,3 +20,4 @@ HTML
 Starbucks LOGO
 + CURRENT | http://clemmoaroundtheworld.com/wp-content/uploads/2013/10/Starbucks-Logo-clemmo.gif
 + ORIGINAL | https://thesocietypages.org/socimages/files/2008/06/media-starbucks-logo1.jpg
++ Knock-Off Logos | https://duckduckgo.com/?q=starbucks+logo+knockoff&t=ffab&iar=images&iax=images&ia=images
